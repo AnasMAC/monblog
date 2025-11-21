@@ -1,0 +1,82 @@
+html, body { 
+    height: 100%; 
+}
+
+body { 
+    color: #bfbfbf; 
+    background: black; 
+    font-family: 'Futura-Medium', 'Futura', 'Trebuchet MS', sans-serif; 
+    margin: 0;
+    padding: 0;
+}
+
+h1 { 
+    color: white; 
+}
+
+.titreBillet {
+    margin-bottom: 0px;
+}
+
+#global {
+    min-height: 100%;
+    background: #333534; 
+    width: 70%; 
+    margin: auto;
+    text-align: justify; 
+    padding: 5px 20px; 
+    box-sizing: border-box; /* Added for better box model */
+}
+
+#contenu {
+    margin-bottom: 30px; 
+    padding: 10px 0; /* Added some padding */
+}
+
+#titreBlog, #piedBlog { 
+    text-align: center;
+    margin: 20px 0; /* Added spacing */
+}
+
+/* Additional improvements you might want to add */
+article {
+    background: #404240; /* Slightly lighter background for articles */
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+    border-left: 3px solid #bfbfbf;
+}
+
+time {
+    color: #8f8f8f;
+    font-size: 0.9em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #555;
+    margin: 25px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    #global {
+        width: 95%;
+        padding: 5px 10px;
+    }
+}
+
+/* Link styling */
+a {
+    color: #bfbfbf;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
